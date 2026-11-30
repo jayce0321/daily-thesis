@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:50:18 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:51:21 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.11.30]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-11-30-politics.html</link>
+    <description><![CDATA["권력 재편의 교차로: 한국 내정 격변과 김정은 방중이 만드는 동북아 新질서" — 이재명 정부의 821조 예산·사법 긴장·해병대 개편이 동시에 진행되는 가운데, 김정은 방중으로 북·중 연대가 가시화되며 한반도를 둘러싼 권력 재편이 복합적으로 맞물리고 있다.]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:51:21 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-30-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.11.30]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-11-30.html</link>
     <description><![CDATA["코스피 8.9% 폭등, AI·금리 피벗 기대가 한국 증시를 깨운다" — Fed 금리 결정 주간을 앞두고 AI 반도체 사이클 재가속과 피벗 기대감이 겹치며, 코스피가 매수 사이드카까지 발동하는 역사적 급등을 연출했다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Tue, 17 Nov 2026 04:53:17 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-17-culture.html</guid>
     <category><![CDATA[컬처]]></category>
-  </item>
-<item>
-    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.11.17]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-11-17-politics.html</link>
-    <description><![CDATA["특검 정국과 APEC 외교: 한국 권력 재편의 이중 압박" — 이재명 정부의 조작기소특검 강행과 821조 예산 시정연설이 국내 권력 지형을 흔드는 가운데, APEC 무대에서는 미·중 기술패권 갈등이 한국 외교의 선택 압력을 높이고 있다.]]></description>
-    <pubDate>Tue, 17 Nov 2026 04:52:17 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-17-politics.html</guid>
-    <category><![CDATA[정치]]></category>
   </item>
   </channel>
 </rss>
