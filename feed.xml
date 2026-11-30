@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 27 Nov 2026 18:37:51 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:50:18 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.11.30]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-11-30.html</link>
+    <description><![CDATA["코스피 8.9% 폭등, AI·금리 피벗 기대가 한국 증시를 깨운다" — Fed 금리 결정 주간을 앞두고 AI 반도체 사이클 재가속과 피벗 기대감이 겹치며, 코스피가 매수 사이드카까지 발동하는 역사적 급등을 연출했다.]]></description>
+    <pubDate>Mon, 30 Nov 2026 03:50:18 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-30.html</guid>
+    <category><![CDATA[경제·투자]]></category>
+  </item>
+<item>
     <title><![CDATA[📅 주간 다이제스트 데일리 테제 | 2026.11.28]]></title>
     <link>https://jayce0321.github.io/daily-thesis/weekly-2026-W48.html</link>
     <description><![CDATA[AI 쇼크·K컬처 제도화·권력 재편의 삼중 충돌 — AI·반도체가 석유를 대체하는 경제 전환, 사법·예산이 충돌하는 정치 균열, K컬처의 제도화라는 세 흐름이 모두 '기존 질서의 교체'라는 하나의 서사로 수렴한다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Tue, 17 Nov 2026 04:52:17 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-17-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.11.17]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-11-17.html</link>
-    <description><![CDATA["AI 거품 균열, 전쟁발 인플레 복귀" — AI 하이퍼스케일러 거품 경고와 전쟁發 인플레 재점화가 맞물리며, 시장은 '고금리 장기화 + 기술주 디레이팅'의 이중 충격 국면에 진입했다.]]></description>
-    <pubDate>Tue, 17 Nov 2026 04:51:19 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-17.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
