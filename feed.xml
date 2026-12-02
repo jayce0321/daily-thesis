@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 11:21:33 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:56:49 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.02]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-02.html</link>
+    <description><![CDATA["반도체가 쏘아올린 공, 슈퍼위크가 가른다" — 한국 반도체 수출 급등과 글로벌 위험선호 회복이 맞물렸지만, 다음 주 FOMC·BOJ의 '매파' 결정이 랠리의 지속 여부를 가르는 최대 변수다.]]></description>
+    <pubDate>Wed, 02 Dec 2026 00:56:49 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-02.html</guid>
+    <category><![CDATA[경제·투자]]></category>
+  </item>
+<item>
     <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.01]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-01-culture.html</link>
     <description><![CDATA["K-콘텐츠, 플랫폼·AI·아이콘으로 세계 재편" — AI 생성 음악의 음방 1위 충격, SM의 멀티레이블 확장, CJ ENM의 미국 무료 스트리밍 진출, G-Dragon의 하입비스트100 선정까지 — K-콘텐츠가 기술·자본·인물 3축으로 글로벌 문화 헤게모니를 동시다발 확장하고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Thu, 19 Nov 2026 03:55:38 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-19-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.11.19]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-11-19.html</link>
-    <description><![CDATA["금리 충격 재점화, 시장은 버티는가" — Fed 추가 긴축 신호 속 미 10년물 5.1% 돌파 — 위험자산은 선별적으로 버티고, 금·유가는 무너졌다]]></description>
-    <pubDate>Thu, 19 Nov 2026 03:54:38 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-19.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
