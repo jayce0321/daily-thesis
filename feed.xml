@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:54:17 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:55:16 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.07]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-07-culture.html</link>
+    <description><![CDATA["K콘텐츠, 글로벌 플랫폼의 24시간 기본값이 되다" — K드라마·K팝·K엔터테크가 단순 한류 붐을 넘어 글로벌 콘텐츠 생태계의 '디폴트 옵션'으로 편입되는 구조적 전환점에 도달했다.]]></description>
+    <pubDate>Mon, 07 Dec 2026 03:55:16 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-07-culture.html</guid>
+    <category><![CDATA[컬처]]></category>
+  </item>
+<item>
     <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.07]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-07-politics.html</link>
     <description><![CDATA["권력 재편의 교차로: 한국·중동·미국 동시 변환" — 한국 이재명 정부의 국회 예산 주도권 경쟁, 이스라엘 네타냐후 실각 임박, 미국 중동 군사 개입 확대가 동시에 진행되며 2026년 말 글로벌 권력 지형이 급격히 재편되고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Tue, 24 Nov 2026 06:35:36 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-24-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.11.24]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-11-24.html</link>
-    <description><![CDATA["연준 패러다임 전환: 긴축 재개 공포가 시장을 가른다" — Fed 의장 교체(워시) 신호와 미 10년물 5% 돌파가 맞물리며 '유동성 파티 종료' 공포가 글로벌 자산시장을 선별적으로 강타하고 있다.]]></description>
-    <pubDate>Mon, 23 Nov 2026 17:08:38 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-24.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
