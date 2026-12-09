@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:19:14 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:51:34 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.10]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-10.html</link>
+    <description><![CDATA["연준 독립성 vs 트럼프 압박 — 긴축 연장의 역설" — Fed가 2026년 마지막 FOMC에서 금리를 25bp 인상(4.00~4.25%)하고 2027년 추가 2회 인상을 시사하자, 트럼프의 노골적 압박에도 불구하고 '연준 독립성 프리미엄'이 시장의 새 변수로 부상했다.]]></description>
+    <pubDate>Wed, 09 Dec 2026 19:51:34 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-10.html</guid>
+    <category><![CDATA[경제·투자]]></category>
+  </item>
+<item>
     <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.09]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-09-culture.html</link>
     <description><![CDATA["K-콘텐츠, 장르를 초월해 글로벌 문화 인프라가 되다" — BTS 투어 1조 원 돌파·바밍타이거 NPR 선정·아일릿 음방 5관왕·CJ ENM 미국 무료 채널 진출까지 — K-콘텐츠가 팝·드라마·음악 전 장르에서 동시에 글로벌 인프라로 굳어지고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Thu, 26 Nov 2026 04:36:52 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-26-culture.html</guid>
     <category><![CDATA[컬처]]></category>
-  </item>
-<item>
-    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.11.26]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-11-26-politics.html</link>
-    <description><![CDATA["권력 재편 속 대외 압박의 교차점" — 한국 정치는 예산·사법·대북 현안이 동시에 충돌하는 가운데, 미국의 과잉생산 관세·중국 엘리트 낙마·북핵 고도화라는 글로벌 권력 재편이 한국의 정책 선택지를 더욱 좁히고 있다.]]></description>
-    <pubDate>Thu, 26 Nov 2026 04:35:53 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-26-politics.html</guid>
-    <category><![CDATA[정치]]></category>
   </item>
   </channel>
 </rss>
