@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:52:27 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:53:27 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.11]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-11-culture.html</link>
+    <description><![CDATA["K콘텐츠, AI 갈등과 글로벌 확장의 교차로" — K드라마·K팝이 미국·일본 등 글로벌 주류 시장으로 무서운 속도로 확장되는 동시에, 출판·콘텐츠 현장에서는 AI 활용을 둘러싼 창작자-산업 간 충돌이 가시화되고 있다.]]></description>
+    <pubDate>Fri, 11 Dec 2026 11:53:27 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-11-culture.html</guid>
+    <category><![CDATA[컬처]]></category>
+  </item>
+<item>
     <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.11]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-11-politics.html</link>
     <description><![CDATA["사법 균열과 외압의 교차로: 한국 정치의 임계점" — 대법원장 탄핵·이중 특검 출범으로 한국 사법·정치 체계가 전례 없는 긴장에 돌입한 가운데, 미국의 대한(對韓) 통상 압박과 이스라엘 정권 교체 등 글로벌 권력 재편이 동시에 한국의 대외 전략 선택지를 압박하고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Fri, 27 Nov 2026 18:37:51 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/weekly-2026-W48.html</guid>
     <category><![CDATA[주간 다이제스트]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.11.28]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-11-28.html</link>
-    <description><![CDATA["AI·반도체가 오일을 대체한다 — 슈퍼위크를 앞둔 시장의 선택" — 반도체 수출이 처음으로 석유를 추월한 2026년, AI 주도 성장 내러티브가 금리 불확실성을 압도하며 글로벌 위험자산 랠리를 견인 중이다.]]></description>
-    <pubDate>Fri, 27 Nov 2026 15:59:37 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-28.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
