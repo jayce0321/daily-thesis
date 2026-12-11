@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:53:27 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:46:06 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.12]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-12.html</link>
+    <description><![CDATA["Fed 추가 인상 충격 — 긴축의 끝이 아닌 연장" — 미 연준이 기준금리를 4.00~4.25%로 추가 인상하고 2027년 추가 인상 경로까지 시사하면서, '피벗 기대'가 무너지고 위험자산 전반이 동반 급락하는 긴축 연장 국면에 진입했다.]]></description>
+    <pubDate>Fri, 11 Dec 2026 22:46:06 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-12.html</guid>
+    <category><![CDATA[경제·투자]]></category>
+  </item>
+<item>
     <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.11]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-11-culture.html</link>
     <description><![CDATA["K콘텐츠, AI 갈등과 글로벌 확장의 교차로" — K드라마·K팝이 미국·일본 등 글로벌 주류 시장으로 무서운 속도로 확장되는 동시에, 출판·콘텐츠 현장에서는 AI 활용을 둘러싼 창작자-산업 간 충돌이 가시화되고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Mon, 30 Nov 2026 03:50:18 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-11-30.html</guid>
     <category><![CDATA[경제·투자]]></category>
-  </item>
-<item>
-    <title><![CDATA[📅 주간 다이제스트 데일리 테제 | 2026.11.28]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/weekly-2026-W48.html</link>
-    <description><![CDATA[AI 쇼크·K컬처 제도화·권력 재편의 삼중 충돌 — AI·반도체가 석유를 대체하는 경제 전환, 사법·예산이 충돌하는 정치 균열, K컬처의 제도화라는 세 흐름이 모두 '기존 질서의 교체'라는 하나의 서사로 수렴한다.]]></description>
-    <pubDate>Fri, 27 Nov 2026 18:37:51 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/weekly-2026-W48.html</guid>
-    <category><![CDATA[주간 다이제스트]]></category>
   </item>
   </channel>
 </rss>
