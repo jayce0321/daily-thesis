@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:19:08 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:20:10 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.16]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-16-politics.html</link>
+    <description><![CDATA["권력 재편의 교차로: 국내 사법·인사 갈등과 G20 지정학 재편" — 이재명 정부의 사법·인사 주도권 장악 시도와 트럼프 주도 G20의 지정학 재편이 동시에 진행되며, 한국은 국내 권력 구조 재정립과 대외 전략적 압박이라는 이중 과제에 직면했다.]]></description>
+    <pubDate>Tue, 15 Dec 2026 16:20:10 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-16-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.16]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-16.html</link>
     <description><![CDATA["금리 불확실성의 귀환, 시장은 다시 매크로 앞에 무릎 꿇다" — 美 연준의 매파 기조 재확인과 글로벌 성장 둔화 우려가 겹치며, 고평가 위험자산에서 자금이 이탈하는 '매크로 리프라이싱(re-pricing)' 국면이 본격화되고 있다.]]></description>
@@ -240,14 +248,6 @@
     <description><![CDATA["금리 정점 통과 베팅 — 위험자산 랠리의 조건" — 미 10년물 국채 5% 돌파 경계 속에서도 증시·반도체·금이 동반 상승 — 시장은 'FOMC 매파 리스크'를 소화하며 위험자산 재진입을 선택하고 있다.]]></description>
     <pubDate>Wed, 02 Dec 2026 17:56:09 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-03.html</guid>
-    <category><![CDATA[경제·투자]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.02]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-02.html</link>
-    <description><![CDATA["반도체가 쏘아올린 공, 슈퍼위크가 가른다" — 한국 반도체 수출 급등과 글로벌 위험선호 회복이 맞물렸지만, 다음 주 FOMC·BOJ의 '매파' 결정이 랠리의 지속 여부를 가르는 최대 변수다.]]></description>
-    <pubDate>Wed, 02 Dec 2026 00:56:49 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-02.html</guid>
     <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
