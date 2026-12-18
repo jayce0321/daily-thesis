@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:52:56 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:53:54 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.18]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-18-culture.html</link>
+    <description><![CDATA["K-콘텐츠, 트렌드를 넘어 패러다임으로" — K-팝·K-드라마가 일시적 유행을 졸업하고, 글로벌 문화 소비의 기본값(default)으로 자리잡는 '패러다임 전환'이 2026년 연말 복수의 지표로 동시에 확인되고 있다.]]></description>
+    <pubDate>Fri, 18 Dec 2026 01:53:54 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-18-culture.html</guid>
+    <category><![CDATA[컬처]]></category>
+  </item>
+<item>
     <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.18]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-18-politics.html</link>
     <description><![CDATA["권력 재편의 소용돌이: 한국 정치의 사법-행정 충돌과 글로벌 권력 재배치" — 이재명 정부의 지지율 급락·조희대 탄핵·825조 예산 충돌이 한국 내 권력 재편을 가속화하는 가운데, 미국의 대중 반도체 통제·러-북 협력 노골화가 글로벌 질서 균열을 심화시키고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Mon, 07 Dec 2026 03:53:17 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-07.html</guid>
     <category><![CDATA[경제·투자]]></category>
-  </item>
-<item>
-    <title><![CDATA[📅 주간 다이제스트 데일리 테제 | 2026.12.05]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/weekly-2026-W49.html</link>
-    <description><![CDATA[균열 위의 랠리: 반도체·권력·AI가 뒤흔든 한 주 — 반도체·AI·K-콘텐츠가 동시에 정점을 찍는 호황의 이면에, 고용 충격·금리 장벽·권력 균열이라는 세 개의 단층선이 동시에 활성화되고 있다.]]></description>
-    <pubDate>Fri, 04 Dec 2026 17:37:59 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/weekly-2026-W49.html</guid>
-    <category><![CDATA[주간 다이제스트]]></category>
   </item>
   </channel>
 </rss>
