@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:37:58 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:38:53 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.22]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-22-culture.html</link>
+    <description><![CDATA["K콘텐츠, 역설의 성장: 해외 폭발·국내 수축" — 해외 수요는 역대 최고조인데 국내 드라마 제작은 30% 감소 — K콘텐츠는 '글로벌 브랜드'와 '국내 산업 공동화' 사이 갈림길에 섰다.]]></description>
+    <pubDate>Tue, 22 Dec 2026 03:38:53 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-22-culture.html</guid>
+    <category><![CDATA[컬처]]></category>
+  </item>
+<item>
     <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.22]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-22-politics.html</link>
     <description><![CDATA["권력 재편기, 한국과 미국의 동시 흔들림" — 이재명 정부의 개혁 드라이브와 트럼프의 레임덕 조짐이 맞물리며, 한미 양국 모두 권력 구조의 균열과 재편이 동시에 진행되고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Wed, 09 Dec 2026 07:18:13 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-09-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.09]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-09.html</link>
-    <description><![CDATA["Fed 긴축 재가속 vs. 한국 K자 디커플링" — 미 연준의 추가 금리 인상 경로가 재점화되는 가운데, 반도체 호황에도 내수 온기가 없는 한국은 'K자형 구조' 속에서 코스피만 나홀로 상승하는 취약한 랠리를 이어가고 있다.]]></description>
-    <pubDate>Tue, 08 Dec 2026 17:33:36 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-09.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
