@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:36:56 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:37:58 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.22]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-22-politics.html</link>
+    <description><![CDATA["권력 재편기, 한국과 미국의 동시 흔들림" — 이재명 정부의 개혁 드라이브와 트럼프의 레임덕 조짐이 맞물리며, 한미 양국 모두 권력 구조의 균열과 재편이 동시에 진행되고 있다.]]></description>
+    <pubDate>Tue, 22 Dec 2026 03:37:58 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-22-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.22]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-22.html</link>
     <description><![CDATA["AI發 인플레이션 vs 금리 — 2027 시장의 결전" — AI 주도 설비투자 과열이 새로운 인플레이션 원천으로 부상하면서, 연준·ECB·BOJ의 긴축 경로가 동시에 재점화되고 글로벌 자산시장은 '성장 기대'와 '금리 부담' 사이의 줄다리기에 진입했다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Tue, 08 Dec 2026 17:33:36 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-09.html</guid>
     <category><![CDATA[경제·투자]]></category>
-  </item>
-<item>
-    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.08]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-08-culture.html</link>
-    <description><![CDATA["K-콘텐츠, 글로벌 생태계의 중심축으로" — K-드라마·K팝·K-커머스가 단일 콘텐츠 소비를 넘어 글로벌 엔터테인먼트 인프라로 확장되며, 2026년 연말 문화 지형을 재편하고 있다.]]></description>
-    <pubDate>Tue, 08 Dec 2026 07:59:13 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-08-culture.html</guid>
-    <category><![CDATA[컬처]]></category>
   </item>
   </channel>
 </rss>
