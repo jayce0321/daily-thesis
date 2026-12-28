@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:31:04 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:32:02 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.28]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-28-culture.html</link>
+    <description><![CDATA["K-팝, 트렌드를 넘어 패러다임으로" — 빅뱅 48만5천명 돔투어·라이즈 메이시스 퍼레이드·넷플릭스 K-콘텐츠 연속 론칭으로, K-팝·K-콘텐츠는 일시적 유행이 아닌 글로벌 문화 인프라로 자리잡고 있다.]]></description>
+    <pubDate>Mon, 28 Dec 2026 02:32:02 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-28-culture.html</guid>
+    <category><![CDATA[컬처]]></category>
+  </item>
+<item>
     <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.28]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-28-politics.html</link>
     <description><![CDATA["권력 재편의 계절: 한국 정치 격랑과 글로벌 강압 외교의 교차" — 이재명 정부의 권력 집중·사법부 탄핵 공세와 트럼프발 군사적 압박 외교가 동시에 가속화되며, '힘의 정치'가 국내외를 관통하는 핵심 변수로 부상했다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Tue, 15 Dec 2026 00:14:24 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-15.html</guid>
     <category><![CDATA[경제·투자]]></category>
-  </item>
-<item>
-    <title><![CDATA[🎬 컬처 데일리 테제 | 2026.12.14]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-14-culture.html</link>
-    <description><![CDATA["K-콘텐츠, 플랫폼을 삼키다" — K-드라마·K팝·K-디저트까지 — '한국산 문화'가 글로벌 플랫폼의 24시간을 채우는 '콘텐츠 제국' 단계로 진입했다.]]></description>
-    <pubDate>Mon, 14 Dec 2026 10:22:12 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-14-culture.html</guid>
-    <category><![CDATA[컬처]]></category>
   </item>
   </channel>
 </rss>
