@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:10:32 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:30:01 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.28]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-28.html</link>
+    <description><![CDATA["금리의 두 얼굴: 기술주엔 단비, 신흥국엔 먹구름" — 미 PCE 인플레이션 가속·AI발 물가 경계감 속에서 나스닥은 오르고 코스피는 흔들리는 '금리 수혜/피해 디커플링' 국면이다.]]></description>
+    <pubDate>Mon, 28 Dec 2026 02:30:01 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-28.html</guid>
+    <category><![CDATA[경제·투자]]></category>
+  </item>
+<item>
     <title><![CDATA[📅 주간 다이제스트 데일리 테제 | 2026.12.26]]></title>
     <link>https://jayce0321.github.io/daily-thesis/weekly-2026-W52.html</link>
     <description><![CDATA[균열의 연말: 긴축·권력·K콘텐츠의 삼중 전환 — AI발 인플레이션·정치 권력 재편·K콘텐츠 공동화가 동시에 진행되는 이 주는, 2027년을 지배할 '새로운 불균형'의 출발점이다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Mon, 14 Dec 2026 10:21:12 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-14-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.14]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-14.html</link>
-    <description><![CDATA["금리 불확실성이 시장 전체를 짓누른다" — FOMC 앞 인플레이션 재점화 우려와 연준 긴축 장기화 베팅이 주식·금·채권을 동시에 압박하는 '공통 분모 리스크' 국면]]></description>
-    <pubDate>Mon, 14 Dec 2026 10:20:16 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-14.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
