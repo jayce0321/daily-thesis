@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 02:30:01 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 02:31:04 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.28]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-28-politics.html</link>
+    <description><![CDATA["권력 재편의 계절: 한국 정치 격랑과 글로벌 강압 외교의 교차" — 이재명 정부의 권력 집중·사법부 탄핵 공세와 트럼프발 군사적 압박 외교가 동시에 가속화되며, '힘의 정치'가 국내외를 관통하는 핵심 변수로 부상했다.]]></description>
+    <pubDate>Mon, 28 Dec 2026 02:31:04 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-28-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.28]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-28.html</link>
     <description><![CDATA["금리의 두 얼굴: 기술주엔 단비, 신흥국엔 먹구름" — 미 PCE 인플레이션 가속·AI발 물가 경계감 속에서 나스닥은 오르고 코스피는 흔들리는 '금리 수혜/피해 디커플링' 국면이다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Mon, 14 Dec 2026 10:22:12 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-14-culture.html</guid>
     <category><![CDATA[컬처]]></category>
-  </item>
-<item>
-    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.14]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-14-politics.html</link>
-    <description><![CDATA["권력 재편의 소용돌이: 사법·행정·외교 삼중 충돌" — 이재명 대통령이 순방 중 행안부 장관 임명을 강행하고 대법원장 탄핵심판이 시작되는 가운데, 트럼프 2기의 G20 약화·이란 압박이 겹치며 한국 정치는 국내외 동시 다발 권력 재편 압력에 직면했다.]]></description>
-    <pubDate>Mon, 14 Dec 2026 10:21:12 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-14-politics.html</guid>
-    <category><![CDATA[정치]]></category>
   </item>
   </channel>
 </rss>
