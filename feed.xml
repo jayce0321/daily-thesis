@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:08:01 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:09:02 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.30]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-30-politics.html</link>
+    <description><![CDATA["권력 재편기의 한국, 전선은 국내외 동시다발" — 이재명 정부 출범 초기 국정 동력이 낮은 지지율·여야 충돌·예산 정국에 발목 잡힌 가운데, 미국의 쿠바 군사 타격과 북한의 적대적 두 국가론 재확인이 한반도 안보 환경을 중층적으로 압박하고 있다.]]></description>
+    <pubDate>Wed, 30 Dec 2026 03:09:02 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-30-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.30]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-30.html</link>
     <description><![CDATA["Fed 금리 인상 재개 — 고부채·고밸류 자산의 균열" — 2027년 첫 금리 인상이 가시화되면서, 부채 많은 기업·과열 자산에서 자금이 빠지고 채권·방어주로 무게중심이 이동하는 '매크로 패러다임 전환'이 본격화되고 있다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Thu, 17 Dec 2026 02:56:39 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-17-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.17]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-17.html</link>
-    <description><![CDATA["금리 불확실성이 시장을 가른다: 반도체만 살고 나머지는 흔들린다" — FOMC·일본은행 결정을 앞둔 '슈퍼위크'에서 반도체(SOX +2.43%)만 나홀로 반등하며 시장의 선택적 위험 회피가 뚜렷해졌다.]]></description>
-    <pubDate>Wed, 16 Dec 2026 16:38:12 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-17.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
