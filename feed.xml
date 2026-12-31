@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:14:09 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:15:13 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2026.12.31]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2026-12-31-politics.html</link>
+    <description><![CDATA["권력 재편의 연말: 한국 정치 공백과 미국발 대외 충격의 교차" — 한국은 대법원장 탄핵 정국·민생법 무더기 일몰이라는 내부 권력 공백을 겪는 동시에, 트럼프의 쿠바 군사타격·중러 밀착이라는 글로벌 충격파가 한반도 안보 방정식을 뒤흔드는 이중 위기에 처해 있다.]]></description>
+    <pubDate>Thu, 31 Dec 2026 03:15:13 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-31-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.31]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2026-12-31.html</link>
     <description><![CDATA["연준 매파 충격—2027 금리 인상 공포가 시장을 가른다" — 12월 FOMC 의사록이 촉발한 '추가 금리 인상 + 빅스텝 가능성'이 2026년 마지막 거래일 글로벌 자산시장의 명암을 갈랐다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Fri, 18 Dec 2026 01:52:56 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-18-politics.html</guid>
     <category><![CDATA[정치]]></category>
-  </item>
-<item>
-    <title><![CDATA[📊 경제·투자 데일리 테제 | 2026.12.18]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/2026-12-18.html</link>
-    <description><![CDATA["AI 인플레이션 공포 속 긴축 연장, 그러나 시장은 반등" — Fed·ECB의 AI 주도 인플레이션 경계로 긴축이 길어지는데도, 나스닥·반도체·금·원유가 동반 급등하며 시장은 '유동성 낙관'으로 맞불을 놓고 있다.]]></description>
-    <pubDate>Fri, 18 Dec 2026 01:51:53 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-18.html</guid>
-    <category><![CDATA[경제·투자]]></category>
   </item>
   </channel>
 </rss>
