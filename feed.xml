@@ -7,10 +7,18 @@
     <link>https://jayce0321.github.io/daily-thesis</link>
     <description>경제·투자·정치·컬처 — 시장을 관통하는 하나의 테제 by Jayce</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:22:29 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:23:23 -0000</lastBuildDate>
     <ttl>60</ttl>
     <atom:link href="https://jayce0321.github.io/daily-thesis/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title><![CDATA[🏛️ 정치 데일리 테제 | 2027.01.01]]></title>
+    <link>https://jayce0321.github.io/daily-thesis/2027-01-01-politics.html</link>
+    <description><![CDATA["균열과 재편: 한국 정치 복원과 글로벌 질서 재편의 교차점" — 이재명 정부의 국정 안정화 시도와 트럼프발 관세·안보 압박이 동시에 진행되며, 한국 정치는 내부 분열과 외부 압력이라는 이중 도전에 직면했다.]]></description>
+    <pubDate>Fri, 01 Jan 2027 03:23:23 -0000</pubDate>
+    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2027-01-01-politics.html</guid>
+    <category><![CDATA[정치]]></category>
+  </item>
+<item>
     <title><![CDATA[📊 경제·투자 데일리 테제 | 2027.01.01]]></title>
     <link>https://jayce0321.github.io/daily-thesis/2027-01-01.html</link>
     <description><![CDATA["연준 긴축 재가속 — 수출 호황 속 금리 역풍" — Fed의 추가 금리 인상 기조 확인으로 글로벌 유동성이 다시 조이는 가운데, 한국은 역대 최대 수출 실적이라는 펀더멘털 방패와 고금리·고환율 리스크 사이에서 방향을 저울질하는 국면이다.]]></description>
@@ -241,14 +249,6 @@
     <pubDate>Mon, 21 Dec 2026 01:40:47 -0000</pubDate>
     <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/2026-12-21.html</guid>
     <category><![CDATA[경제·투자]]></category>
-  </item>
-<item>
-    <title><![CDATA[📅 주간 다이제스트 데일리 테제 | 2026.12.19]]></title>
-    <link>https://jayce0321.github.io/daily-thesis/weekly-2026-W51.html</link>
-    <description><![CDATA[균열의 시대 — 금리·권력·문화 삼중 재편 — 고금리·권력 균열·문화 패권이 동시에 재편되는 이 주는, 위기와 기회가 같은 얼굴을 하고 있다는 것을 보여줬다.]]></description>
-    <pubDate>Fri, 18 Dec 2026 15:31:43 -0000</pubDate>
-    <guid isPermaLink="true">https://jayce0321.github.io/daily-thesis/weekly-2026-W51.html</guid>
-    <category><![CDATA[주간 다이제스트]]></category>
   </item>
   </channel>
 </rss>
